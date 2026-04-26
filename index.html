@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="App.css" />
+  </head>
+  <body>
+    <!-- React mounts the entire app into this single div -->
+    <div id="root"></div>
+
+    <!-- Babel lets us write JSX directly in the browser without a build step -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- type="text/babel" tells Babel to transform this script before running it -->
+    <script type="text/babel" src="App.jsx"></script>
+  </body>
+</html>
